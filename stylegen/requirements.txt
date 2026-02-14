@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+torch
+numpy
+Pillow 
+jinja2
+requests
+python-multipart
+torchvision
